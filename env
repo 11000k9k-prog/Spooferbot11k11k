@@ -1,0 +1,23 @@
+# =====================================================
+# CONFIGURACIÓN — rellena tus valores aquí
+# =====================================================
+
+# Telegram
+TELEGRAM_TOKEN=8308488486:AAG4T26mKsz6XRB9dxaWz7xym_tlDVQYYB0
+
+# APIs de verificación
+NUMVERIFY_API_KEY=7f83b0f8111cd9210390cf4d41598d62
+MAILBOXLAYER_API_KEY=3056cab4868ab815a4188200be0a71cf
+
+# SMTP (correos)
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+EMAIL_SENDER=blockshoot21@gmail.com
+EMAIL_PASSWORD=vokqzvbmwvztftso
+IMAGEN_PATH=C:/Users/11.000K9/Desktop/SPOOFPRO/correos/logo.png
+LINK_DEFAULT=https://departamentofraude.com/
+
+# Twilio (llamadas)
+TWILIO_ACCOUNT_SID=AC92f00116afdd989f8bb41c6dc653a5ed
+TWILIO_AUTH_TOKEN=4a913de66896b855f6718595822c4312
+NUMERO_TWILIO=+16183607419
